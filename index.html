@@ -14,12 +14,14 @@
     background-color: #070907;
   }
 
+  /* ===== 电脑端默认背景：bg-pc.jpg ===== */
   body {
-    background: url("./bg.jpg") center 42% / cover no-repeat fixed;
+    background: url("./bg-pc.jpg") center 42% / cover no-repeat fixed;
     position: relative;
     overflow-x: hidden;
   }
 
+  /* 电脑端右侧压暗渐变，保证文字清晰 */
   body::before {
     content: "";
     position: fixed;
@@ -127,19 +129,18 @@
     filter: brightness(1.08);
   }
 
-  /* ===== 手机竖屏适配 ===== */
+  /* ===== 手机端专属样式：换 bg-mobile.jpg ===== */
   @media (max-width: 820px) {
     body {
-      background-attachment: scroll;
-      background-position: 32% center;
-      background-size: cover;
+      background: url("./bg-mobile.jpg") center center / cover no-repeat scroll;
     }
 
+    /* 手机端整体压暗 + 上下渐变，保证文字和按钮可读 */
     body::before {
       background: linear-gradient(
         180deg,
-        rgba(0, 0, 0, 0.45) 0%,
-        rgba(0, 0, 0, 0.68) 45%,
+        rgba(0, 0, 0, 0.42) 0%,
+        rgba(0, 0, 0, 0.62) 45%,
         rgba(0, 0, 0, 0.82) 100%
       );
     }
@@ -154,7 +155,7 @@
       text-align: center;
     }
 
-    /* 手机修复标题变黑：取消透明渐变，用纯白+绿光 */
+    /* 修复部分手机标题变黑问题 */
     h1 {
       font-size: 40px;
       color: #ffffff;
@@ -169,7 +170,6 @@
       margin-bottom: 18px;
     }
 
-    /* 四个标签尽量一行排齐，不出现 3+1 换行 */
     .meta-tags {
       justify-content: center;
       flex-wrap: nowrap;
@@ -207,7 +207,7 @@
 
       <div class="meta-tags">
         <span class="tag">Android 7.0+</span>
-        <span class="tag">v1.0</span>
+        <span class="tag">v1.0.0</span>
         <span class="tag">51.5 MB</span>
         <span class="tag">本地运行</span>
       </div>
@@ -216,8 +216,10 @@
         一款轻量深色系个人多功能工具箱。所有数据均保存在本机，无需联网，打开即用。
       </p >
 
-      <!-- 记得把 href 换成你加好镜像前缀的下载链接 -->
-      <a class="download-btn" href=" " target="_blank">
+      <!-- 保留你之前改好的镜像下载链接；注意确认 Tag 是 v1.0 还是 v1.0.0 -->
+      <a class="download-btn"
+         href=" "
+         target="_blank">
         ⬇️ 下载 Android 安装包
       </a >
     </div>
