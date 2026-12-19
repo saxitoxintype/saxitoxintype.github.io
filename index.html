@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>幻梦工具箱 - 下载与介绍</title>
+<title>幻梦 - 下载与介绍</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -17,7 +17,6 @@
   /* 电脑端背景 */
   body {
     background: url("./bg-pc.jpg") center 42% / cover no-repeat fixed;
-    position: relative;
     overflow-x: hidden;
   }
 
@@ -101,7 +100,7 @@
       0 0 18px rgba(0, 0, 0, 0.8);
   }
 
-  /* ===== 三个下载按钮区域 ===== */
+  /* ===== 下载按钮区域 ===== */
   .download-group {
     display: flex;
     flex-wrap: wrap;
@@ -115,7 +114,6 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
     padding: 16px 22px;
     border-radius: 14px;
     font-size: 17px;
@@ -126,25 +124,13 @@
     white-space: nowrap;
   }
 
-  /* 主按钮：蓝奏云 */
-  .btn-lanzou {
-    flex: 1.2;
-    background: linear-gradient(135deg, #0ee076 0%, #06b658 100%);
-    color: #fff;
-    box-shadow:
-      0 14px 34px rgba(0, 0, 0, 0.5),
-      0 8px 26px rgba(7, 193, 96, 0.5),
-      inset 0 1.5px 0 rgba(255, 255, 255, 0.45);
-  }
-
-  /* 次按钮：123云盘 */
-  .btn-123 {
+  /* 主按钮：Gitee */
+  .btn-gitee {
     flex: 1;
-    background: rgba(10, 24, 18, 0.78);
-    color: #7dffbd;
-    border: 1.5px solid rgba(18, 225, 117, 0.65);
-    backdrop-filter: blur(8px);
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+    background: linear-gradient(135deg, #07c160, #12e175);
+    color: #062414;
+    border: 1.5px solid rgba(93, 255, 168, 0.6);
+    box-shadow: 0 8px 22px rgba(7, 193, 96, 0.35);
   }
 
   /* 次按钮：GitHub */
@@ -167,10 +153,6 @@
     color: #b7c2bd;
     line-height: 1.6;
     text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
-  }
-
-  .hint strong {
-    color: #5dffa8;
   }
 
   /* ===== 手机端适配 ===== */
@@ -255,42 +237,43 @@
 
   <main class="stage">
     <div class="content-box">
-      <h1>幻梦工具箱</h1>
+      <h1>幻梦</h1>
 
       <div class="meta-tags">
         <span class="tag">Android 7.0+</span>
         <span class="tag">v1.0</span>
         <span class="tag">51.6 MB</span>
         <span class="tag">本地运行</span>
+        <span class="tag">jimory</span>
       </div>
 
       <p class="desc">
         一款轻量深色系个人多功能工具箱。所有数据均保存在本机，无需联网，打开即用。
       </p>
 
-      <!-- 三个下载按钮 -->
+      <!-- 下载按钮 -->
       <div class="download-group">
 
-       <!-- 1. Gitee 国内高速下载（主按钮） -->
-<a class="download-btn btn-lanzou"
-   href="https://gitee.com/jimorytype/huanmeng/releases/download/v1.0/app.apk"
-   target="_blank"
-   rel="noopener">
-  ⬇️ 国内高速下载（Gitee）
-</a>
+        <!-- 1. Gitee 国内高速下载（主按钮） -->
+        <a class="download-btn btn-gitee"
+           href="https://gitee.com/jimorytype/huanmeng/releases/download/v1.0/app.apk"
+           target="_blank"
+           rel="noopener">
+          国内高速下载（Gitee）
+        </a>
 
-<!-- 2. GitHub 备用 -->
-<a class="download-btn btn-github"
-   href="https://github.com/saxitoxintype/saxitoxintype.github.io/releases/download/v1.0/app.apk"
-   target="_blank"
-   rel="noopener">
-  🐙 GitHub 备用
-</a>
+        <!-- 2. GitHub 备用 -->
+        <a class="download-btn btn-github"
+           href="https://github.com/saxitoxintype/saxitoxintype.github.io/releases/download/v1.0/app.apk"
+           target="_blank"
+           rel="noopener">
+          GitHub 备用
+        </a>
 
       </div>
 
       <p class="hint">
-         优选采用国内高速gitee下载
+        优选采用国内高速 Gitee 下载
       </p>
     </div>
   </main>
